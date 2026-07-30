@@ -14,5 +14,4 @@ Tegelijkertijd zie ik ook in dat globalisme en de vrije markt tot veel problemen
 
 
 ```
-The final element.
 ```
